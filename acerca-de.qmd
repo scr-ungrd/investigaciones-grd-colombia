@@ -86,9 +86,9 @@ El proceso editorial de evaluación y revisión de capítulos tendrá cuatro pas
 
 5.  El equipo editorial envía los capítulos aprobados para diagramación, pruebas de galera y culminar el proceso de publicación.
 
-## Este portal
+## Esta página
 
-Este portal reúne los tres volúmenes publicados de la serie (2021, 2023 y 2025) y sus 34 capítulos de investigación. La serie la elaboran la Subdirección para el Conocimiento del Riesgo (SCR) de la UNGRD y la Comisión Asesora para el Fomento de la Ciencia, Tecnología e Innovación en Gestión del Riesgo.
+Esta página reúne los tres volúmenes publicados de la serie (2021, 2023 y 2025) y sus 34 capítulos de investigación. La serie la editan la Subdirección para el Conocimiento del Riesgo (SCR) de la UNGRD y la Comisión Asesora para el Fomento de la Ciencia, Tecnología e Innovación en Gestión del Riesgo.
 
 ### Licencias
 
@@ -99,7 +99,7 @@ Este portal reúne los tres volúmenes publicados de la serie (2021, 2023 y 2025
 
 El sitio se construye con [Quarto](https://quarto.org) y se publica en GitHub Pages. El código fuente está en [GitHub](https://github.com/scr-ungrd/investigaciones-grd-colombia).
 
-## Equipo del portal
+## Equipo de la colección digital
 
 **Líder del proyecto**
 : **Mauricio Romero Torres** · ORCID: [0000-0003-3282-0372](https://orcid.org/0000-0003-3282-0372) · GitHub: [mromerot](https://github.com/mromerot) · Contrato de prestación de servicios n.º 9677-PPAL001-1552-2025
